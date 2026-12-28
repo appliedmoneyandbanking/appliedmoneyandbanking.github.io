@@ -8,6 +8,12 @@ baseurl: ""
 # false hides the book from Google and other search engines.
 search_engines: true
 
+# Google Analytics (the same property as colinpadams.com). Leave blank to turn it off.
+google_analytics: G-2F8B08LKWV
+
+plugins:
+  - jekyll-sitemap
+
 markdown: kramdown
 kramdown:
   input: GFM

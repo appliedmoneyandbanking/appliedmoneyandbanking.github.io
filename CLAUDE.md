@@ -47,8 +47,9 @@ GitHub Pages builds it with Jekyll from `main`. No theme.
 - **Figures:** `cd _figures/<folder> && sh ../build.sh ../../images/<chapter>`, then `python3 _tools/phone_figures.py` if the figure has a
   phone version. Use `scale=0.01` with coordinates under about 575. Classes: `keyed` (graph with a key beside it), `wide` (full width),
   `map`. A new wide figure needs a phone version: add it to `_tools/phone_figures.py` and wrap the image in `<picture>`.
-- **Search engines:** `search_engines` in `_config.yml` (on since Dec 28, 2026, when the old copy was hidden).
-- **No analytics** yet. Colin's personal site uses GoatCounter and Google Analytics.
+- **Search engines:** `search_engines` in `_config.yml` (on since Dec 28, 2026, when the old copy was hidden). `jekyll-sitemap` makes `/sitemap.xml` and `/robots.txt`.
+- **Analytics:** Google Analytics, the same property as colinpadams.com (`google_analytics` in `_config.yml`). It loads only on the live site.
+  To see only the book in reports, filter by hostname.
 - **Preview:** `bundle exec jekyll build -d /tmp/amb` (set `LANG=C.UTF-8`), then screenshot at 390, 844x390, 820, 1280 and 1600 wide.
 - **Domain, once bought:** add a `CNAME` file with `appliedmoneyandbanking.com`, change `url` in `_config.yml`, set the DNS records.
 - Liquid treats `{{` and `{%` as code; avoid them in chapter text. MathJax doesn't know `\Bar`; `equations.js` defines it.
@@ -131,10 +132,8 @@ GitHub Pages builds it with Jekyll from `main`. No theme.
   edits (b instead of q, upright fee formula, buying only, "As of 2027" answers). Add any new website-only edit there too.
   Classical Economics is **not** regenerated (edited by hand). Money and Markets problems were written for the website
   (Dec 21, 2026) and are not in the LaTeX master or the PDF.
-- The PDF version is `teaching/MoneyBanking.pdf` in the personal site repo (from Colin's OneDrive
-  `Teaching/2026/Money and Banking (Fall 2026)/Practice Materials/M+B Student Materials.pdf`). It is linked on the
-  personal site's Teaching page ("Materials") and at the top of All Practice Problems, so don't delete it there. The PDF and LaTeX still use q and the older
-  Fed chair and budget answers.
+- **Never link a PDF of the practice problems from this site** (Colin, Dec 28, 2026). A PDF exists on his personal site's Teaching page
+  ("Materials"); it still uses q and the older Fed chair and budget answers.
 
 ## Chapter notes
 

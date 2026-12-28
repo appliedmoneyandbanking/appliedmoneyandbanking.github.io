@@ -5,7 +5,7 @@ permalink: /practice-problems/
 
 {% include toc %}
 
-These are all of the practice problems from the book, organized by chapter. I recommend you work each problem on your own before checking the answer. Reading an answer is much easier than producing one, and only the second shows you are ready for an exam. A PDF version of these practice problems is available <a href="https://colinpadams.com/teaching/MoneyBanking.pdf" target="_blank">here</a>.
+These are all of the practice problems from the book, organized by chapter. I recommend you work each problem on your own before checking the answer. Reading an answer is much easier than producing one, and only the second shows you are ready for an exam.
 
 ## {% include chapter page="money-and-markets" title=true plain=true %}
 
