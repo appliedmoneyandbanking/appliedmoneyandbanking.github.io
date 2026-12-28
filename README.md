@@ -2,6 +2,6 @@
 
 The online textbook for Money and Banking at Georgia College & State University, by [Colin P. Adams](https://colinpadams.com).
 
-Read it at https://appliedmoneyandbanking.github.io
+Read it at https://appliedmoneyandbanking.com
 
 © 2026 Colin P. Adams. All Rights Reserved.

@@ -1,7 +1,7 @@
 # Guide for Claude: Applied Money and Banking (Colin Adams)
 
 The online textbook for Colin's Money and Banking class at Georgia College & State University (GCSU). Live at
-https://appliedmoneyandbanking.github.io, later at **appliedmoneyandbanking.com** (not bought yet). It was moved here on
+https://appliedmoneyandbanking.com (the github.io address redirects there). It was moved here on
 Dec 28, 2026 from colinpadams.com/money-and-banking/ (repo `Colin-P-Adams/Colin-P-Adams.github.io`). The chapters were copied word
 for word. The old copy is hidden, not deleted: its files stay in the personal site's repository, but that site skips them, so no URL opens them.
 Colin doesn't want the book mentioned or linked on his personal site for now.
@@ -57,7 +57,8 @@ GitHub Pages builds it with Jekyll from `main`. No theme.
 - **Analytics:** Google Analytics, the same property as colinpadams.com (`google_analytics` in `_config.yml`). It loads only on the live site.
   To see only the book in reports, filter by hostname.
 - **Preview:** `bundle exec jekyll build -d /tmp/amb` (set `LANG=C.UTF-8`), then screenshot at 390, 844x390, 820, 1280 and 1600 wide.
-- **Domain, once bought:** add a `CNAME` file with `appliedmoneyandbanking.com`, change `url` in `_config.yml`, set the DNS records.
+- **Domain:** appliedmoneyandbanking.com, registered at Porkbun (Dec 28, 2026), connected by the `CNAME` file (never delete it) and `url` in `_config.yml`.
+  DNS at Porkbun: four A records to GitHub (185.199.108.153 to 185.199.111.153) and `www` CNAME to `appliedmoneyandbanking.github.io`.
 - Liquid treats `{{` and `{%` as code; avoid them in chapter text. MathJax doesn't know `\Bar`; `equations.js` defines it.
 
 ## Textbook content rules
@@ -227,4 +228,3 @@ GitHub Pages builds it with Jekyll from `main`. No theme.
 - Solve the heading + bold key term duplication.
 - Early 2027: recheck the sports betting map (Wisconsin online betting not yet live; Nebraska pushing online betting).
 - Colin may send the lecture notes `.tex` so figures can match his originals exactly.
-- Connect the domain once Colin buys it.
