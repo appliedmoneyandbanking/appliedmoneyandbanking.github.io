@@ -3,7 +3,8 @@
 The online textbook for Colin's Money and Banking class at Georgia College & State University (GCSU). Live at
 https://appliedmoneyandbanking.github.io, later at **appliedmoneyandbanking.com** (not bought yet). It was moved here on
 Dec 28, 2026 from colinpadams.com/money-and-banking/ (repo `Colin-P-Adams/Colin-P-Adams.github.io`). The chapters were copied word
-for word. **Leave the old copy alone** until Colin says to remove it. If a chapter is edited before then, edit it here.
+for word. The old copy is hidden, not deleted: its files stay in the personal site's repository, but that site skips them, so no URL opens them.
+Colin doesn't want the book mentioned or linked on his personal site for now.
 
 ## Colin's rules (always follow)
 
@@ -46,8 +47,7 @@ GitHub Pages builds it with Jekyll from `main`. No theme.
 - **Figures:** `cd _figures/<folder> && sh ../build.sh ../../images/<chapter>`, then `python3 _tools/phone_figures.py` if the figure has a
   phone version. Use `scale=0.01` with coordinates under about 575. Classes: `keyed` (graph with a key beside it), `wide` (full width),
   `map`. A new wide figure needs a phone version: add it to `_tools/phone_figures.py` and wrap the image in `<picture>`.
-- **Search engines are blocked** (`search_engines: false` in `_config.yml`) while the old copy is still up, so Google doesn't show two copies.
-  Set it to `true` when the old copy is removed.
+- **Search engines:** `search_engines` in `_config.yml` (on since Dec 28, 2026, when the old copy was hidden).
 - **No analytics** yet. Colin's personal site uses GoatCounter and Google Analytics.
 - **Preview:** `bundle exec jekyll build -d /tmp/amb` (set `LANG=C.UTF-8`), then screenshot at 390, 844x390, 820, 1280 and 1600 wide.
 - **Domain, once bought:** add a `CNAME` file with `appliedmoneyandbanking.com`, change `url` in `_config.yml`, set the DNS records.
@@ -133,7 +133,7 @@ GitHub Pages builds it with Jekyll from `main`. No theme.
   (Dec 21, 2026) and are not in the LaTeX master or the PDF.
 - The PDF version is `teaching/MoneyBanking.pdf` in the personal site repo (from Colin's OneDrive
   `Teaching/2026/Money and Banking (Fall 2026)/Practice Materials/M+B Student Materials.pdf`). It is linked on the
-  Teaching page ("Materials") and at the top of All Practice Problems. The PDF and LaTeX still use q and the older
+  personal site's Teaching page ("Materials") and at the top of All Practice Problems, so don't delete it there. The PDF and LaTeX still use q and the older
   Fed chair and budget answers.
 
 ## Chapter notes
@@ -220,4 +220,4 @@ GitHub Pages builds it with Jekyll from `main`. No theme.
 - Solve the heading + bold key term duplication.
 - Early 2027: recheck the sports betting map (Wisconsin online betting not yet live; Nebraska pushing online betting).
 - Colin may send the lecture notes `.tex` so figures can match his originals exactly.
-- Remove the old copy from colinpadams.com when Colin says so, turn on `search_engines`, and connect the domain.
+- Connect the domain once Colin buys it.

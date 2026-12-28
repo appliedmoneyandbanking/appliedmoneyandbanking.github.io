@@ -5,8 +5,8 @@ description: A work in progress, written to accompany my Money and Banking class
 url: https://appliedmoneyandbanking.github.io
 baseurl: ""
 
-# Set to true when the book is ready for search engines (and the copy on colinpadams.com is retired).
-search_engines: false
+# false hides the book from Google and other search engines.
+search_engines: true
 
 markdown: kramdown
 kramdown:
