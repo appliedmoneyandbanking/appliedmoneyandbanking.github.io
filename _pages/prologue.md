@@ -3,19 +3,12 @@ title: "Prologue"
 permalink: /prologue/
 ---
 
-{% include toc %}
+This textbook is a work in progress. I am building it to help students in my *Money and Banking* course at Georgia College & State University, and I will continue to add and revise chapters.
 
-## About This Textbook
+Use it alongside your class notes, not instead of them. The practice problems focus on the math and graphs from class, so they do not cover every concept you need to know.
 
-This textbook is a work in progress. I am building it to help students in my *Money and Banking* course at Georgia College & State University. It is still under heavy construction: chapters are added as they are finished, and existing chapters will continue to change.
+If you find a mistake or something is unclear, please email me at <a href="mailto:colin.adams@gcsu.edu">colin.adams@gcsu.edu</a>.
 
-## How to Use This Textbook
-
-1. **Work each practice problem on your own before checking the answer.** Reading an answer is much easier than producing one, and only the second shows you are ready for an exam. I expect you to perform about as well on the exam as you do on these practice problems without the help of your notes. Click "Show answer" under a problem to check your work.
-2. **Use this textbook alongside your class notes, not instead of them.** The practice problems focus on the math and graphs from class and only cover concepts that connect to them.
-
-{% comment %}
 ## Acknowledgements
 
-To be added later.
-{% endcomment %}
+I am grateful to Dr. Brent A. Evans, who taught me Money and Banking at Georgia College in Spring 2021. His teaching shaped how I understand and teach this subject, and my notes from his class were the starting point for my own course. His free personal finance textbook, [freefinancebook.com](https://www.freefinancebook.com/), inspired me to write one for Money and Banking, and he encouraged me to do it. Any errors are my own.

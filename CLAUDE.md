@@ -120,6 +120,8 @@ GitHub Pages builds it with Jekyll from `main`. No theme.
   Passive Investing uses them without redefining them (not bold, no key terms).
 - **Classical Economics SRAS/AD/LRAS style** is approved: an h3 heading, then the bold full name and definition.
 
+- **Prologue:** approved wording (Dec 28, 2026), with no "On this page" panel. Don't reword it without asking.
+
 ## Practice problems
 
 - Each chapter's problems live **once** in `_includes/problems/<chapter>.md` and are included on
