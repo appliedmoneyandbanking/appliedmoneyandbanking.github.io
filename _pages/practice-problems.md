@@ -1,5 +1,6 @@
 ---
 title: "All Practice Problems"
+tab: Practice
 permalink: /practice-problems/
 ---
 

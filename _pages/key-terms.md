@@ -1,5 +1,6 @@
 ---
 title: "All Key Terms"
+tab: Key Terms
 permalink: /key-terms/
 ---
 

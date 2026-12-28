@@ -1,5 +1,6 @@
 ---
 title: About the Author
+tab: Author
 permalink: /about-the-author/
 main_class: author
 ---

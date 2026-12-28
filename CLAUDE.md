@@ -19,6 +19,10 @@ Colin doesn't want the book mentioned or linked on his personal site for now.
 
 - Colors: Campus Green #245C4F, dark green #1D3C34, gold #B0AA7E, ink #05161d, navy #003765 (footer only). No GCSU logo.
   Fonts: Libre Franklin (headings, menus), Source Serif 4 (text).
+- **Browser tab:** always "Applied M&B | " then a short name: Home, Contents, Author, Prologue, Ch1 to Ch15, Key Terms, Practice. Chapters are
+  automatic; other pages set `tab:` in their front matter. Link previews keep the full title.
+- **Favicon:** an open book holding up a bank whose middle pillar is a gold $, on a transparent background. `images/favicon.svg` switches to lighter
+  colors in dark mode; `favicon.ico` (one middle green) is the fallback, and `images/apple-touch-icon.png` has a white background.
 - **Homepage:** centered title, name (links to colinpadams.com, underlined only on hover), one sentence, three links, green sweep. No footer.
 - **Computer (1180px and wider):** no header. Green chapter panel on the left edge with the book title on ONE line, text at most 820px wide,
   "On this page" panel on the right edge. Subsections pop out to the left on hover. Previous/Next boxes end each page.
