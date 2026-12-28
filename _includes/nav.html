@@ -1,0 +1,18 @@
+{%- comment -%} The list of pages. include.fold=true gives the phone menu its folding parts. {%- endcomment -%}
+<a class="book-title" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+{%- assign n = 0 -%}
+{%- for part in site.data.book -%}
+{%- assign here = false -%}{%- for c in part.children -%}{%- if c.url == page.url -%}{%- assign here = true -%}{%- endif -%}{%- endfor -%}
+{%- assign folds = false -%}{%- if include.fold and part.title contains "Part " -%}{%- assign folds = true -%}{%- endif -%}
+{%- if folds -%}
+<button type="button" class="part fold" aria-expanded="{{ here }}" aria-controls="menu-part-{{ forloop.index }}">{{ part.title }}</button>
+{%- elsif part.title != "Front" -%}
+<p class="part">{{ part.title }}</p>
+{%- endif -%}
+<ul{% if folds %} id="menu-part-{{ forloop.index }}"{% unless here %} hidden{% endunless %}{% endif %}>
+{%- for c in part.children -%}
+{%- if c.chapter -%}{%- assign n = n | plus: 1 -%}{%- endif -%}
+<li><a href="{{ c.url | relative_url }}"{% if c.url == page.url %} class="current" aria-current="page"{% endif %}>{% if c.chapter %}{{ n }}. {% endif %}{{ c.title }}</a></li>
+{%- endfor -%}
+</ul>
+{%- endfor -%}

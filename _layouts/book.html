@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+{% include head.html %}
+<script src="{{ '/assets/js/equations.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+{%- include chapter-number url=page.url -%}{%- assign this_chapter = chapter_number -%}
+{%- include neighbors -%}
+{%- assign has_toc = false -%}{%- assign body = content -%}
+{%- if content contains "<!--toc-end-->" -%}
+{%- assign halves = content | split: "<!--toc-end-->" -%}{%- assign has_toc = true -%}{%- assign body = halves[1] -%}
+{%- endif -%}
+<body class="{% if has_toc or page.sections %}three{% else %}two{% endif %}">
+<a class="skip" href="#main">Skip to the text</a>
+<header class="topbar"><a href="{{ '/' | relative_url }}">{{ site.title }}</a><button type="button" class="menu-button" aria-expanded="false" aria-controls="menu">Menu</button></header>
+<div class="columns">
+<nav class="left" aria-label="Chapters"><div class="stick">{% include nav.html %}</div></nav>
+<main id="main" class="{{ page.main_class }}">
+<article{% if this_chapter != "" %} data-chapter style='--ch: "{{ this_chapter }}"'{% endif %}>
+<h1>{% if this_chapter != "" %}Chapter {{ this_chapter }}: {% endif %}{{ page.title }}</h1>
+{{ body }}
+</article>
+{%- if page.pager != false %}
+<nav class="pager" aria-label="Previous and next page">
+{% if prev_url != "" %}<a href="{{ prev_url | relative_url }}"><small>Previous</small>{{ prev_title }}</a>{% endif %}
+{% if next_url != "" %}<a class="next" href="{{ next_url | relative_url }}"><small>Next</small>{{ next_title }}</a>{% endif %}
+</nav>
+{%- endif %}
+</main>
+{% if has_toc or page.sections -%}
+<nav class="right" aria-label="On this page"{% if this_chapter != "" %} data-chapter style='--ch: "{{ this_chapter }}"'{% endif %}><div class="stick"><p class="on-this-page">On this page</p>
+{% if has_toc %}{{ halves[0] }}{% else %}<ul class="toc-list">{% for part in site.data.book %}{% if part.title != "Front" %}<li><a href="#{{ part.title | slugify }}">{{ part.title }}</a></li>{% endif %}{% endfor %}</ul>{% endif %}
+</div></nav>
+{%- endif %}
+</div>
+<footer>© 2026 Colin P. Adams. All Rights Reserved.</footer>
+<nav id="menu" aria-label="Menu" hidden>{% include nav.html fold=true %}</nav>
+<div class="bottombar">
+{% if prev_url != "" %}<a href="{{ prev_url | relative_url }}" aria-label="Previous: {{ prev_title }}">‹ {{ prev_short }}</a>{% else %}<span></span>{% endif %}
+<button type="button" class="menu-button" aria-expanded="false" aria-controls="menu">Menu</button>
+{% if next_url != "" %}<a href="{{ next_url | relative_url }}" aria-label="Next: {{ next_title }}">{{ next_short }} ›</a>{% else %}<span></span>{% endif %}
+</div>
+<script src="{{ '/assets/js/book.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+</body>
+</html>

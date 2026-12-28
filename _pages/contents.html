@@ -1,0 +1,38 @@
+---
+title: Table of Contents
+permalink: /contents/
+main_class: contents
+sections: true
+pager: false
+---
+{%- comment -%} Chapters come from _data/book.yml, and each chapter's sections from its own headings. {%- endcomment -%}
+{%- assign nl = "
+" -%}{%- assign mark = nl | append: "## " -%}{%- assign skip = "Footnotes|Key Terms|Practice Problems" | split: "|" -%}{%- assign n = 0 -%}
+{%- for part in site.data.book -%}
+{% if part.title != "Front" %}<h2 id="{{ part.title | slugify }}">{{ part.title }}</h2>{% endif %}
+<ul class="rows">
+{%- for c in part.children -%}{%- if c.url == page.url -%}{%- continue -%}{%- endif -%}
+{%- if c.chapter -%}
+{%- assign n = n | plus: 1 -%}{%- assign p = site.pages | where: "url", c.url | first -%}{%- assign raw = p.content -%}
+{%- capture list -%}
+{%- assign k = 0 -%}
+{%- if raw contains '<h2 id="' -%}
+{%- assign bits = raw | split: '<h2 id="' -%}
+{%- for b in bits offset: 1 -%}{%- assign id = b | split: '"' | first -%}{%- assign t = b | split: '</h2>' | first | split: '>' | last -%}
+{%- unless skip contains t -%}{%- assign k = k | plus: 1 -%}<li><a href="{{ c.url | relative_url }}#{{ id }}"><span class="n">{{ n }}.{{ k }}</span><span>{{ t }}</span></a></li>{%- endunless -%}{%- endfor -%}
+{%- else -%}
+{%- assign bits = raw | split: mark -%}
+{%- for b in bits offset: 1 -%}{%- assign t = b | split: nl | first | strip -%}{%- assign id = t | remove: "'" | remove: "’" | slugify -%}
+{%- unless skip contains t -%}{%- assign k = k | plus: 1 -%}<li><a href="{{ c.url | relative_url }}#{{ id }}"><span class="n">{{ n }}.{{ k }}</span><span>{{ t | replace: "'", "’" }}</span></a></li>{%- endunless -%}{%- endfor -%}
+{%- endif -%}
+{%- endcapture -%}
+<li><div class="row"><a href="{{ c.url | relative_url }}"><span class="n">{{ n }}</span><span>{{ c.title }}</span></a>
+{%- if c.soon -%}<span class="soon">Coming soon</span>
+{%- elsif list != "" -%}<button type="button" class="fold" aria-expanded="false" aria-controls="sections-{{ n }}" aria-label="Sections of {{ c.title }}"></button>{%- endif -%}</div>
+{%- if list != "" and c.soon != true -%}<ul class="sections" id="sections-{{ n }}" hidden>{{ list }}</ul>{%- endif -%}</li>
+{%- else -%}
+<li><div class="row"><a href="{{ c.url | relative_url }}"><span>{{ c.title }}</span></a></div></li>
+{%- endif -%}
+{%- endfor -%}
+</ul>
+{%- endfor -%}

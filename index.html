@@ -1,0 +1,26 @@
+---
+layout: null
+title: Home
+---
+<!doctype html>
+<html lang="en">
+<head>
+{% include head.html %}
+</head>
+<body class="home">
+<main>
+<h1>{{ site.title }}</h1>
+<p class="by"><a href="https://colinpadams.com">Colin Adams</a></p>
+<p class="about">{{ site.description | escape }}</p>
+<nav aria-label="Main">
+<a href="{{ '/contents/' | relative_url }}">Chapters</a>
+<a href="{{ '/key-terms/' | relative_url }}">Key Terms</a>
+<a href="{{ '/practice-problems/' | relative_url }}">Practice Problems</a>
+</nav>
+</main>
+<svg class="sweep" aria-hidden="true" viewBox="0 0 1280 220" preserveAspectRatio="none">
+<path d="M0 16 C240 140 430 178 640 178 S1040 140 1280 16 V220 H0 Z" fill="#245C4F"/>
+<path d="M0 16 C240 140 430 178 640 178 S1040 140 1280 16" fill="none" stroke="#B0AA7E" stroke-width="6" vector-effect="non-scaling-stroke"/>
+</svg>
+</body>
+</html>

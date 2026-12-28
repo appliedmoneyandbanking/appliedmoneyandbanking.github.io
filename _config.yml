@@ -1,0 +1,25 @@
+# Applied Money and Banking (Colin P. Adams)
+title: Applied Money and Banking
+author: Colin P. Adams
+description: A work in progress, written to accompany my Money and Banking class at Georgia College & State University.
+url: https://appliedmoneyandbanking.github.io
+baseurl: ""
+
+# Set to true when the book is ready for search engines (and the copy on colinpadams.com is retired).
+search_engines: false
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  auto_ids: true
+  entity_output: as_char
+  toc_levels: 2..3
+  smart_quotes: lsquo,rsquo,ldquo,rdquo
+
+include: [_pages]
+exclude: [_figures, _tools, CLAUDE.md, README.md, Gemfile, Gemfile.lock, vendor]
+
+defaults:
+  - scope: {path: "_pages", type: pages}
+    values: {layout: book}

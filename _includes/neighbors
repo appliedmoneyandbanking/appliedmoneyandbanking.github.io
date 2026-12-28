@@ -1,0 +1,10 @@
+{%- comment -%} Sets prev_* and next_* (url, title, short) for the current page. {%- endcomment -%}
+{%- assign prev_url = "" -%}{%- assign next_url = "" -%}{%- assign _found = false -%}{%- assign _n = 0 -%}
+{%- assign _lu = "/" -%}{%- assign _lt = "Home" -%}{%- assign _ls = "Home" -%}
+{%- for _s in site.data.book -%}{%- for _c in _s.children -%}
+{%- assign _t = _c.title -%}{%- assign _sh = _c.short | default: _c.title -%}
+{%- if _c.chapter -%}{%- assign _n = _n | plus: 1 -%}{%- assign _t = _n | append: ". " | append: _c.title -%}{%- assign _sh = "Ch. " | append: _n -%}{%- endif -%}
+{%- if _found and next_url == "" -%}{%- assign next_url = _c.url -%}{%- assign next_title = _t -%}{%- assign next_short = _sh -%}{%- endif -%}
+{%- if _c.url == page.url -%}{%- assign _found = true -%}{%- assign prev_url = _lu -%}{%- assign prev_title = _lt -%}{%- assign prev_short = _ls -%}{%- endif -%}
+{%- assign _lu = _c.url -%}{%- assign _lt = _t -%}{%- assign _ls = _sh -%}
+{%- endfor -%}{%- endfor -%}
