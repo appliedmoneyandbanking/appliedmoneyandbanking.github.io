@@ -167,7 +167,7 @@ GitHub Pages builds it with Jekyll from `main`. No theme.
   Yield Curve as an Economic Indicator), Quantitative Easing; notation $$i_{n,t}$$, $$i_{1,t+1}$$ (future-proof, no years; the practice
   problems still use 2100, 2101...); Colin's track record numbers stay: last 8 recessions preceded by an inversion, 3 false positives
   (2022 to 2024 is one); 2020 (COVID) is the correlation-not-causation example; no random-dates probability (Colin says his 3% is
-  inflated), but keep the point that the link could be chance that gained power once people believed it; bank runs/SVB/FDIC left out;
+  inflated), but keep the point that the link could be chance that gained power once people believed it; bank runs/SVB/FDIC left out; short-term YIELDS are more volatile but long-term PRICES are (corrected Dec 28, 2026; the lecture notes, section 12, have prices backwards);
   graphs from `_figures/yield-curve-chapter/make.py`; the spread chart is interactive with recession shading), 10 Stocks (first draft Dec 23, 2026, not yet reviewed by Colin; from notes section 13;
   an untitled opening on what a stock is (residual claimants, limited liability, IPO, debt vs equity financing), then sections
   Stock Market Indexes (subsections Price-Weighted, Value-Weighted), Value of Stocks, Dividend Discount Model, Stocks and Risk;
