@@ -1,5 +1,5 @@
 {%- comment -%} The list of pages. include.fold=true gives the phone menu its folding parts. {%- endcomment -%}
-<a class="book-title" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+<a class="book-title" href="{{ '/' | relative_url }}">{% unless include.fold %}<img src="{{ '/images/sidebar-icon.svg' | relative_url }}" alt="" width="26" height="26">{% endunless %}{{ site.title }}</a>
 {%- assign n = 0 -%}
 {%- for part in site.data.book -%}
 {%- assign here = false -%}{%- for c in part.children -%}{%- if c.url == page.url -%}{%- assign here = true -%}{%- endif -%}{%- endfor -%}

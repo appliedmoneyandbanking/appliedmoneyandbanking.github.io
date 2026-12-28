@@ -23,9 +23,11 @@ Colin doesn't want the book mentioned or linked on his personal site for now.
   automatic; other pages set `tab:` in their front matter. Link previews keep the full title.
 - **Favicon:** an open book holding up a bank whose middle pillar is a gold $, on a transparent background. `images/favicon.svg` switches to lighter
   colors in dark mode; `favicon.ico` (one middle green) is the fallback, and `images/apple-touch-icon.png` has a white background.
-- **Homepage:** the favicon art large above a centered title (`images/cover-icon.svg`; nowhere else on the site, so it stays an illustration, not a logo), name (links to colinpadams.com, underlined only on hover), one sentence, three links, green sweep. No footer.
+- **Homepage:** the favicon art large above a centered title (`images/cover-icon.svg`), name (links to colinpadams.com, underlined only on hover), one sentence, three links, green sweep. No footer.
 - **Computer (1180px and wider):** no header. Green chapter panel on the left edge with the book title on ONE line, text at most 820px wide,
   "On this page" panel on the right edge. Subsections pop out to the left on hover. Previous/Next boxes end each page.
+  The icon sits before the book title in white and gold (`images/sidebar-icon.svg`); never shrink the title to make room for it.
+- **Link previews** (texts, Teams, social media) show `images/link-preview.png`, a card that looks like the cover.
 - **Phone and tablet:** no header. Bottom bar: previous, Menu, next. The menu opens upward; + shows a section's subsections.
 - **Phone held sideways:** slim top bar in place of the bottom bar; Previous/Next boxes show.
 - **Contents:** each chapter unfolds its sections on computers; a plain list on phones.
