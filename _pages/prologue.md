@@ -11,4 +11,4 @@ If you find a mistake or something is unclear, please email me at <a href="mailt
 
 ## Acknowledgements
 
-I am grateful to Dr. Brent A. Evans, who taught me Money and Banking at Georgia College in Spring 2021. His teaching shaped how I understand and teach this subject, and my notes from his class were the starting point for my own course. His free personal finance textbook, [freefinancebook.com](https://www.freefinancebook.com/), and his encouragement inspired me to begin work on this textbook.
+I am grateful to Dr. Brent A. Evans, who taught me Money and Banking at Georgia College in Spring 2021. His teaching shaped how I understand and teach this subject, and my notes from his class were the starting point for my own course. His encouragement and free personal finance textbook, [freefinancebook.com](https://www.freefinancebook.com/), inspired me to begin work on this one.
