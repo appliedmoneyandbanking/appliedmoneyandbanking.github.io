@@ -30,7 +30,7 @@ Colin doesn't want the book mentioned or linked on his personal site for now.
 - **Link previews** (texts, Teams, social media) show `images/link-preview.png`, a card that looks like the cover.
 - **Phone and tablet:** no header. Bottom bar: previous, Menu, next. The menu opens upward; + shows a section's subsections.
 - **Phone held sideways:** slim top bar in place of the bottom bar; Previous/Next boxes show.
-- **Contents:** each chapter unfolds its sections on computers; a plain list on phones.
+- **Contents:** each chapter unfolds its sections on computers; a plain list on phones. No "On this page" panel (Colin, Dec 29, 2026).
 
 ## How the site is built
 

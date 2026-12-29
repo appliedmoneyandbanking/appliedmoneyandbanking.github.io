@@ -11,7 +11,7 @@
 {%- if content contains "<!--toc-end-->" -%}
 {%- assign halves = content | split: "<!--toc-end-->" -%}{%- assign has_toc = true -%}{%- assign body = halves[1] -%}
 {%- endif -%}
-<body class="{% if has_toc or page.sections %}three{% else %}two{% endif %}">
+<body class="{% if has_toc %}three{% else %}two{% endif %}">
 <a class="skip" href="#main">Skip to the text</a>
 <header class="topbar"><a href="{{ '/' | relative_url }}">{{ site.title }}</a><button type="button" class="menu-button" aria-expanded="false" aria-controls="menu">Menu</button></header>
 <div class="columns">
@@ -28,9 +28,9 @@
 </nav>
 {%- endif %}
 </main>
-{% if has_toc or page.sections -%}
+{% if has_toc -%}
 <nav class="right" aria-label="On this page"{% if this_chapter != "" %} data-chapter style='--ch: "{{ this_chapter }}"'{% endif %}><div class="stick"><p class="on-this-page">On this page</p>
-{% if has_toc %}{{ halves[0] }}{% else %}<ul class="toc-list">{% for part in site.data.book %}{% if part.title != "Front" %}<li><a href="#{{ part.title | slugify }}">{{ part.title }}</a></li>{% endif %}{% endfor %}</ul>{% endif %}
+{{ halves[0] }}
 </div></nav>
 {%- endif %}
 </div>
